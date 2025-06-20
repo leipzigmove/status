@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Statusseite</title>
+  <style>
+    :root {
+      --lvb-yellow: #ffd400;
+      --lvb-blue: #003865;
+      --light-bg: #f9f9f9;
+      --text-color: #000;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: var(--light-bg);
+      color: var(--text-color);
+    }
+
+    header {
+      background-color: var(--lvb-yellow);
+      color: var(--lvb-blue);
+      padding: 1.5rem;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.8rem;
+    }
+
+    main {
+      max-width: 700px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    section {
+      background: #ffffff;
+      border-left: 6px solid var(--lvb-blue);
+      border-radius: 4px;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+    }
+
+    h2 {
+      color: var(--lvb-blue);
+      margin-top: 0;
+    }
+
+    a {
+      color: var(--lvb-blue);
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      header, section {
+        padding: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>LeipzigMOVE Status</h1>
+  </header>
+
+  <main>
+    <section>
+      <h2>Aktueller Status (DE)</h2>
+      <p><strong>Derzeit liegt kein Systemfehler vor.</strong></p>
+      <p>Alle Funktionen von LeipzigMOVE stehen uneingeschränkt zur Verfügung. Vielen Dank für deine Nutzung.</p>
+      <p>Kontakt: <a href="https://www.l.de/kontakt">https://www.l.de/kontakt</a></p>
+    </section>
+
+    <section>
+      <h2>Current Status (EN)</h2>
+      <p><strong>There are currently no system issues.</strong></p>
+      <p>All LeipzigMOVE features are fully available. Thank you for using our service.</p>
+      <p>Contact: <a href="https://www.l.de/kontakt">https://www.l.de/kontakt</a></p>
+    </section>
+  </main>
+
+</body>
+</html>
