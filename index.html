@@ -1,89 +1,110 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Statusseite</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#ffffff">
+  <title>LeipzigMOVE Status | Leipziger Verkehrsbetriebe</title>
+  <link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAE1klEQVR4nOWZy4scVRTGf+fcqu6emc44xs6bqBhlkolJRFyILlQQogsRNxFc+xcIbtyIf4Q7l26iWwkEXAjiA4nEmJineZBJDEmcJPPqnu6ue46L7nkkE+3qmcl0gx9UUQWXqu+753nvFTrA/ccB7kzvYvbCAatfHyXeHVHRCKkYWVl16CKD279nqnxC9nw43el7a42k44i/byXM3a4weWyU6vmXtH5vBMkcDYJJaoWRgld3XAlp6cw68F2GzgJqjRSf2mTN62NUL79MfWLYJAMVIbrRrChup8jKxXXguwydBQCEAoSikqbqTlAChBTLGqKF4LEwGClt8EfM9aHQjiOGBx0XRxJDE3MV85CAJmiiRpBISCKW9KmAB+EI3uJqjuAI5rLWxPKiewELaItYIyIrRW4BOj+4J47y78gXxEuwqLhnXnMfclvA2lef8F5AFzFggLfv/YNVBnHvpXQhQOk7/2FVFugPMasQAP0govs6sIDe+z90aYFeV92Hoas60I/oug70G/7vWaiNHvrX2ghYm6886l8v70P7ISK6nLv+8PulyCkg3vfm7bv0gQ166L1rg1Wm0d67VE4BYfHRlz30FKuoxL2ffViJC/UH7wV0vSJbtIH3RQbozGGqKogL3tp9k6UaBFfHQXoWEF1OorfS/xL0us3Osbk7TKQAovP1awGGgAcBFRh8VBz/EzkskHnwhoE7oq5Cy5cciC5IGkIykhLKPQmJzj+dqBrZbFXdpyHUEDGE9raQATqMWAXz9FGTfRg6C0hpEBu3MMYhvW0uTRxcQATFZrcxd3UUuzHSixzbWcDPNCCOU9pyjvTxq7jWwUESCEXUZoasdv05wuCrPvvDjnXgfB86CpBDhyK79k4wvO8suvEsaG1+W1G0CNaEbHK7VcffiVc+P1j95d2dfuqrwjpwb/HLN0rwO3dG4qUPDjLz06eB6h5HES214sAyM0mmSSq/e+nJo6G08wiVZy4w/k09N5NLNWEM2LvJ4HUT+SxXhs7vtKL4iff2W+3yx167+pY271akOASatqxgc0SKsxLKF9FwXMPg5cjAVAhJE4wo/lBrBxGP7kJzZgAQik/dCLLpGC+MnskjIv8BhxuMvHLNk21HpF7f6D73hlgcAMUlBVUk1gfJJp5HC3vMs7poNmMeGuCI23IBAkbrCBGb2+AEsNpJ0tkGfHeOHHWyuxOanR/dCxc++ZahzRXTuMNq46MaaiVJSrgEJCmKeBTEFZtKLZscQrB2CRSWMJpXY+2UrBbVKEa0/ESMsRx+zXJ5R1cCRMSA2376/aPqsWDePGTNiQMaZ4uC4qGAy/zaIUMkCnhYpN8ivrRxUmhXxgxFo3kkLFl+rKmABSFjh8/7ifcOayglNiOzsd7cLRI3aciSllPMnyW0P//AXMoDL60uMQNDUZVoKiFnXV+RAAD27/+L305/qY+9eNLmbr3p2bW3Y5x4WuJMwFwXDnDypoksCqRGswlSb7VXObBiAe0Mcd1vn5nSyS9uxrvTfwiNZ1VL280HtiBpGUjwCLLYbqu0GpAHu1piLEAxUtpyOSQbbjI5latFX7kF5lHZPUOlfDx8XTvJ2Gtb0YF9Kjpm6FbUSlijZQsP7TzaDmN3WQhlBeLcIIAWNl8h3XiTP0/kEvAPMDXnx7VQwdoAAAAASUVORK5CYII=">
   <style>
-    :root {
-      --lvb-yellow: #ffd400;
-      --lvb-blue: #003865;
-      --light-bg: #f9f9f9;
-      --text-color: #000;
+    /* l.de – Auszug aus ldecss2.css */
+    body{line-height:inherit;margin:0}
+    h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}
+    body{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity));font-family:Roboto,arial,sans-serif}
+    .rounded-lg{border-radius:10px}
+    .bg-primary-yellow{--tw-bg-opacity:1;background-color:rgb(251 193 15/var(--tw-bg-opacity))}
+    .font-bold{font-weight:700}
+    .text-primary-dark-blue{--tw-text-opacity:1;color:rgb(3 44 88/var(--tw-text-opacity))}
+    .underline{text-decoration-line:underline}
+    /* LeipzigMOVE */
+    *{box-sizing:border-box}
+    body{overflow-wrap:anywhere;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;color:#032c58;line-height:1.55;border-top:6px solid #fbc10f}
+    .wrap{width:min(980px,100% - 48px);margin:auto}
+    header{border-bottom:1px solid #dfe6ec}
+    header div,footer div,nav,.top,.hero{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    header img{display:block;width:178px;padding:17px 0}
+    header span{font-size:15px}
+    main{flex:auto;display:flex;flex-direction:column}
+    .hero{padding-block:46px}
+    h1,h2,p{margin:0}
+    h1{font-size:clamp(32px,4.6vw,48px);line-height:1.12;letter-spacing:-.04em}
+    .hero svg{width:26%;max-width:225px}
+    .panel{background:#f4f7fa;border-block:1px solid #e3eaf0;padding:40px 0;flex:auto;display:flex;align-items:center}
+    .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+    section{background:white;border:1px solid #dbe3eb;padding:clamp(22px,3vw,34px);display:flex;flex-direction:column;align-items:flex-start}
+    .top{width:100%;font-size:15px;font-weight:bold}
+    .top span{font-size:13px;background:#edf3f9;padding:4px 10px;border-radius:5px}
+    h2{display:flex;align-items:center;gap:12px;font-size:clamp(21px,2.25vw,26px);font-weight:bold;line-height:1.23;letter-spacing:-.022em;margin:28px 0 16px}
+    h2 svg{flex:none;width:38px}
+    p{color:#374c61;font-size:17px;margin-bottom:28px}
+    a{color:inherit;text-underline-offset:4px}
+    a:focus-visible{outline:3px solid #185990;outline-offset:4px}
+    section a{display:flex;align-items:center;gap:24px;padding:11px 20px;min-height:46px;border-radius:5px;margin-top:auto;text-decoration:none}
+    section a:hover{background:#ffca27}
+    footer div{padding:21px 0;font-size:14px;flex-wrap:wrap}
+    nav a{padding:8px 0}
+    @media(max-width:740px){
+      .cards{grid-template-columns:1fr;gap:16px}
+      .wrap{width:min(540px,100% - 36px)}
+      .hero{padding-block:28px}
+      .hero svg{display:none}
+      header img{width:139px}
+      header span{font-size:13px}
+      .panel{padding:22px 0}
+      h2{margin:20px 0 12px}
+      h2 svg{width:32px}
+      p{font-size:16px;margin-bottom:20px}
+      footer div{gap:4px}
     }
-
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background-color: var(--light-bg);
-      color: var(--text-color);
-    }
-
-    header {
-      background-color: var(--lvb-yellow);
-      color: var(--lvb-blue);
-      padding: 1.5rem;
-      text-align: center;
-    }
-
-    header h1 {
-      margin: 0;
-      font-size: 1.8rem;
-    }
-
-    main {
-      max-width: 700px;
-      margin: 2rem auto;
-      padding: 0 1rem;
-    }
-
-    section {
-      background: #ffffff;
-      border-left: 6px solid var(--lvb-blue);
-      border-radius: 4px;
-      padding: 1.5rem;
-      margin-bottom: 2rem;
-      box-shadow: 0 1px 4px rgba(0,0,0,0.05);
-    }
-
-    h2 {
-      color: var(--lvb-blue);
-      margin-top: 0;
-    }
-
-    a {
-      color: var(--lvb-blue);
-      text-decoration: underline;
-    }
-
-    @media (max-width: 600px) {
-      header, section {
-        padding: 1rem;
-      }
-    }
+    @media(max-width:360px){header span{display:none}h1{font-size:28px}section{padding:16px}}
   </style>
 </head>
 <body>
-
-  <header>
-    <h1>LeipzigMOVE Status</h1>
-  </header>
-
-  <main>
-    <section>
-      <h2>Aktueller Status (DE)</h2>
-      <p><strong>Derzeit liegt kein Systemfehler vor.</strong></p>
+<header><div class="wrap">
+  <a href="https://www.l.de/verkehrsbetriebe/"><img src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4NCjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjExNyIgZmlsbD0ibm9uZSIgdmlld0JveD0iMCAwIDQwMCAxMTciPg0KICA8ZyBjbGlwLXBhdGg9InVybCgjY2xpcDApIj4NCiAgICA8cGF0aCBmaWxsPSIjMDMyQzU4IiBkPSJNMTI0LjczNSA1OC43OTh2LTcuMTYzaC0xNC44NmMtMy4zNjcgMC00LjUyMi0xLjY0Ni00LjUyMi00Ljg1M1YuMjQ3aC04LjM4MXY0Ny4wMzhjMCA2LjE2OCAzLjQ1MyAxMS41MTMgMTEuNDI4IDExLjUxM2gxNi4zMzV6TTE4MS45NiAwaC04Ljg3M3Y4Ljg4NGg4Ljg3M1Ywek0yODEuODgzIDBoLTguODczdjguODg0aDguODczVjB6TTE1Ni4xNjQgMzQuNTNoLTE4Ljc0Yy0uMDY2LTEuOTQ5LjI5OS0zLjg4NyAxLjA2OS01LjY3Ny42OTQtMS42MTEgMS44NTktMi45NzUgMy4zNDEtMy45MTQgMS40ODItLjkzOCAzLjIxMi0xLjQwNyA0Ljk2Ni0xLjM0NiAxLjc0Mi0uMDYzIDMuNDYyLjQwOCA0LjkzIDEuMzUgMS40NjcuOTQyIDIuNjEyIDIuMzEgMy4yOCAzLjkyLjgwMiAxLjc4MyAxLjE5MyAzLjcyMyAxLjE0NCA1LjY3N2wuMDEtLjAxem04LjI5NiA1Ljg0N3YtMy43MWMwLTExLjg0NS02LjQ4OS0yMC4wNjUtMTcuNjcxLTIwLjA2NS0xMC42OSAwLTE3LjY4MiA3LjgxNC0xNy42ODIgMjEuMjk1IDAgMTUuODY0IDguMzA2IDIxLjM4IDE4Ljc1MSAyMS4zOCA3LjMxMiAwIDExLjM0Mi0yLjIyMyAxNS42MTgtNi41bC01LjM0NS01LjAxM2MtMi45NjEgMi45NjEtNS40MyA0LjI3Ni0xMC4xMTMgNC4yNzYtNi44MiAwLTEwLjYwNS00LjUyMi0xMC42MDUtMTEuNjc0bDI3LjA0Ny4wMXpNMTgxLjcyNSAxNy4xMDRoLTguMzkydjQxLjY4MWg4LjM5MlYxNy4xMDR6TTIxOC40MjUgMzcuODk4YzAgNy4zOTctMS4wNjkgMTMuODk3LTguNjM4IDEzLjg5N3MtOC43MTMtNi41LTguNzEzLTEzLjg5N2MwLTcuMzk4IDEuMTQ0LTEzLjgxMiA4LjcxMy0xMy44MTIgNy41NjkgMCA4LjYzOCA2LjQxNCA4LjYzOCAxMy44MTJ6bTguMzgxIDBjMC02LjMzLS40OTItMTMuMzk1LTQuNjgyLTE3LjU5Ny0yLjc5MS0yLjUxLTYuNDQ4LTMuODM1LTEwLjE5OS0zLjY5OS00LjUyMiAwLTcuODg5IDEuMTU1LTExLjAxMSA0Ljk0di00LjQzN2gtOC4yMzJ2NTguNTNoOC4zOTJWNTQuNTJjMy4wMzYgMy42MTMgNi40ODkgNC43NjggMTAuOTM3IDQuNzY4IDMuNzI1LjEzNyA3LjM1NS0xLjE5IDEwLjExMy0zLjY5OSA0LjE5LTQuMjAxIDQuNjgyLTExLjM1MyA0LjY4Mi0xNy42ODJNMjY0LjA4MyA1OC43ODV2LTcuNDgzaC0yMC44ODlsMjAuODg5LTI3LjUzOHYtNi42NkgyMzQuMTV2Ny40NzJoMTkuNTc0bC0yMC43MTggMjcuNTQ5djYuNjZoMzEuMDc3ek0yODEuNjQ3IDE3LjEwNGgtOC4zOTJ2NDEuNjgxaDguMzkyVjE3LjEwNHpNMzE1LjM2NSAzNy4xNmMwIDYuNTc0LS45NTIgMTMuMDg0LTguNTUzIDEzLjA4NC03LjYgMC04LjU1Mi02LjUtOC41NTItMTMuMDc0IDAtNi41NzUuOTg0LTEzLjA3NSA4LjU1Mi0xMy4wNzUgNy41NjkgMCA4LjU1MyA2LjQ5IDguNTUzIDEzLjA2NHptOC4zOTIgMjEuMzhWMTcuMTA0aC04LjEzNnY0LjQzN2MtMy4xMzItMy43ODUtNi40OTktNC45NC0xMC45MzYtNC45NC00LjIwMSAwLTcuNzI5IDEuMzE2LTEwLjAzOCAzLjYyNS00LjAyIDQuMDMtNC42ODMgOS44NjctNC42ODMgMTYuOTMzIDAgNy4wNjYuNjYzIDEyLjkxNCA0LjY4MyAxNi45MzQgMS4zMzIgMS4yNDMgMi44OTggMi4yMSA0LjYwNiAyLjg0NCAxLjcwOC42MzUgMy41MjUuOTI1IDUuMzQ2Ljg1NCA0LjI3NyAwIDcuNzMtMS4xNDMgMTAuNzY2LTQuNzY3djUuMzQ1YzAgNS41OS0yLjcwNSAxMC42MDUtOS43ODIgMTAuNjA1LTEuNjg1LjA2Ny0zLjM2NC0uMjI4LTQuOTI0LS44NjYtMS41NjEtLjYzOC0yLjk2Ni0xLjYwNS00LjEyLTIuODMzbC01LjM0NSA1LjM0NWM0LjM2MiA0LjAzIDguMzkyIDUuNTA1IDE0LjcyIDUuNTA1IDExLjA5NyAwIDE3Ljg0My03LjM5NyAxNy44NDMtMTcuNTg1ek0zNTkuOTMzIDM0LjUzaC0xOC43NDFjLS4wNzEtMS45NDkuMjk0LTMuODg5IDEuMDctNS42NzcuNjkyLTEuNjEgMS44NTQtMi45NzQgMy4zMzQtMy45MTMgMS40ODEtLjkzOCAzLjIxLTEuNDA4IDQuOTYxLTEuMzQ3IDEuNzQ1LS4wNjYgMy40NjcuNDA0IDQuOTM3IDEuMzQ2IDEuNDY5Ljk0MyAyLjYxNSAyLjMxMiAzLjI4NCAzLjkyNC44MDEgMS43ODQgMS4xOTUgMy43MjMgMS4xNTUgNS42Nzd2LS4wMXptOC4zMDYgNS44NDd2LTMuNzFjMC0xMS44NDUtNi41LTIwLjA2NS0xNy42ODItMjAuMDY1LTEwLjY5IDAtMTcuNjcxIDcuODE0LTE3LjY3MSAyMS4yOTUgMCAxNS44NjQgOC4zMDYgMjEuMzggMTguNzQgMjEuMzggNy4zMjMgMCAxMS4zNTMtMi4yMjMgMTUuNjMtNi41bC01LjM0Ni01LjAxM2MtMi45NjEgMi45NjEtNS40MyA0LjI3Ni0xMC4xMTMgNC4yNzYtNi44MzEgMC0xMC42MDUtNC41MjItMTAuNjA1LTExLjY3NGwyNy4wNDcuMDF6TTQwMCAxNy4xMDR2Ny4xNTFoLTEwLjAxN2MtMy4zNzggMC00LjUyMiAxLjYzNi00LjUyMiA0Ljg0M3YyOS42OThoLTguMzkydi0zMC4xOWMwLTYuMTU3IDMuNTA3LTExLjUwMyAxMS40MjgtMTEuNTAzSDQwMHoiLz4NCiAgICA8cGF0aCBmaWxsPSIjRkJDMTBGIiBkPSJNMzQuMjYzIDk0Ljc2Yy0zLjQ2LS4wMDUtNi43NzctMS4zODItOS4yMjQtMy44My0yLjQ0Ny0yLjQ0Ni0zLjgyNC01Ljc2My0zLjgzLTkuMjIzVi4yNDdIMHY4MS40NmMuMDExIDkuMDg0IDMuNjI1IDE3Ljc5MiAxMC4wNDggMjQuMjE1IDYuNDIzIDYuNDIzIDE1LjEzMSAxMC4wMzcgMjQuMjE1IDEwLjA0OGgzNC4xNTVWOTQuNzZIMzQuMjYyeiIvPg0KICAgIDxwYXRoIGZpbGw9IiMwMzJDNTgiIGQ9Ik0zMTIuMjc1IDk1Ljc1M2g1LjYwMnYyLjU5OGgtNC4zODNjLTIuMzQxIDAtMy4wMzYgMS4wNjktMy4wMzYgMy4zMjR2MTQuMjgzaC0yLjk1MXYtMTUuMDYzYzAtMy4xMjIgMS41MTgtNS4xNDIgNC43NjgtNS4xNDJ6TTM4NC41NDIgMTA0LjQ1NmgtMTAuNjkxYy0uMDQ2LTEuMTU1LjE2Ni0yLjMwNS42MjEtMy4zNjguNDEtLjkwOSAxLjA3NC0xLjY4IDEuOTEzLTIuMjIxLjgzOC0uNTQxIDEuODE0LS44MyAyLjgxMi0uODMuOTk3IDAgMS45NzQuMjg5IDIuODEyLjgzLjgzOC41NCAxLjUwMiAxLjMxMiAxLjkxMyAyLjIyMS40NTEgMS4wNjUuNjc2IDIuMjEyLjY2MyAzLjM2OGgtLjA0M3ptMi45NjEgMi4yMjN2LTEuMzE0YzAtNi4wODMtMy4wNDctOS44MjUtOC4zMDYtOS44MjUtNS4yNiAwLTguMzA3IDMuNzg0LTguMzA3IDEwLjM1OSAwIDcuMTUyIDMuNDUzIDEwLjM1OSA4Ljg0MSAxMC4zNTkgMS4zODguMDY0IDIuNzcyLS4xODMgNC4wNTItLjcyMyAxLjI4LS41NDEgMi40MjMtMS4zNiAzLjM0Ni0yLjM5OWwtMi4wMS0xLjc3NGMtLjY1Ny43NjUtMS40OCAxLjM3LTIuNDA2IDEuNzcxLS45MjYuNC0xLjkzMS41ODQtMi45MzkuNTM4LTMuOTEzIDAtNS45NjUtMi41NTUtNS45NjUtNi45OTJoMTMuNjk0em0tMjMuNTE5LS43OGMwIDMuOTQ1LS42NjMgNy43MjktNS4wNTYgNy43MjktNC4zOTQgMC01LjA3OC0zLjc4NC01LjA3OC03LjcyOSAwLTMuOTQ1LjY1Mi03LjczIDUuMDk5LTcuNzNzNS4wNTcgMy43ODUgNS4wNTcgNy43M2gtLjAyMnptMi45ODMgMGMwLTMuMjA3LS40Ni02LjU3NS0yLjQ3LTguNTUyLTEuMzUzLTEuMjA5LTMuMTI1LTEuODQxLTQuOTM5LTEuNzY0LTEuMDg4LS4wODUtMi4xOC4xMDMtMy4xNzcuNTQ4LS45OTcuNDQ0LTEuODY3IDEuMTMtMi41MzEgMS45OTZWODYuNzQyaC0yLjk2MXYyOS4yN2gyLjk2MXYtMi40MjdjLjY0NS44OTUgMS41MDggMS42MSAyLjUwNyAyLjA3OC45OTkuNDY4IDIuMTAxLjY3MiAzLjIwMS41OTUgMS44MTUuMDc1IDMuNTg3LS41NjIgNC45MzktMS43NzUgMi4wMS0yLjA1MiAyLjQ3LTUuMzQ1IDIuNDctOC41NTJ2LS4wMzJ6bS0yNC4wNzUtMS40MTFoLTEwLjY5Yy0uMDU1LTEuMTU0LjE1NC0yLjMwNi42MDktMy4zNjguNDEzLS45MDggMS4wNzgtMS42NzggMS45MTctMi4yMTkuODM5LS41NCAxLjgxNi0uODI4IDIuODE0LS44MjhzMS45NzQuMjg4IDIuODEzLjgyOGMuODM5LjU0IDEuNTA1IDEuMzExIDEuOTE3IDIuMjE5LjQ1MiAxLjA2NS42NzQgMi4yMTIuNjUyIDMuMzY4aC0uMDMyem0yLjk1MSAyLjIyNHYtMS4zNDdjMC02LjA4My0zLjAzNi05LjgyNS04LjI5Ni05LjgyNXMtOC4zMDYgMy43ODQtOC4zMDYgMTAuMzU5YzAgNy4xNTIgMy40NTMgMTAuMzU5IDguODQxIDEwLjM1OSAxLjM4Ny4wNjIgMi43NzEtLjE4NiA0LjA1MS0uNzI2IDEuMjgtLjU0IDIuNDIzLTEuMzU4IDMuMzQ2LTIuMzk2bC0yLjAyLTEuNzc0Yy0uNjU4Ljc2NS0xLjQ4IDEuMzctMi40MDcgMS43NzEtLjkyNi40LTEuOTMxLjU4NC0yLjkzOC41MzgtMy45MDIgMC01Ljk1NS0yLjU1NS01Ljk1NS02Ljk5MmwxMy42ODQuMDMzem0tMjEuNjI3LTIwLjAxM2gtMy4zMjR2My4zMzZoMy4zMjR2LTMuMzM2em0tLjIwMyA5LjA4N2gtMi45NjF2MjAuMjI2aDIuOTYxVjk1Ljc4NnptLTIxLjY2OSAyMC4yMjZ2LTIuNTU1aC0xLjU2MWMtMS44OTIgMC0yLjc1OC0xLjA2OS0yLjc1OC0yLjk2MXYtMTIuMDdoNC4yNzZ2LTIuNjRoLTQuMjc2di02LjIxMWgtMi45NzJ2Ni4yMTFoLTIuNTQ0djIuNjRoMi41NDR2MTIuMTU1YzAgMy4wMDQgMS43MzIgNS40MzEgNS4xODUgNS40MzFoMi4xMDZ6bS0xNi4xNDMtMTEuNTU2aC0xMC42OWMtLjA0Ni0xLjE1NS4xNjUtMi4zMDUuNjItMy4zNjguNDExLS45MDkgMS4wNzUtMS42OCAxLjkxMy0yLjIyMS44MzgtLjU0MSAxLjgxNS0uODMgMi44MTItLjgzLjk5OCAwIDEuOTc0LjI4OSAyLjgxMi44My44MzkuNTQgMS41MDMgMS4zMTIgMS45MTMgMi4yMjEuNDUxIDEuMDY1LjY3NyAyLjIxMi42NjMgMy4zNjhoLS4wNDN6bTIuOTYyIDIuMjIzdi0xLjMxNGMwLTYuMDgzLTMuMDQ3LTkuODI1LTguMzA3LTkuODI1LTUuMjU5IDAtOC4zMDYgMy43ODQtOC4zMDYgMTAuMzU5IDAgNy4xNTIgMy40NTMgMTAuMzU5IDguODQxIDEwLjM1OSAxLjM4OC4wNjQgMi43NzItLjE4MyA0LjA1Mi0uNzIzIDEuMjgtLjU0MSAyLjQyMy0xLjM2IDMuMzQ2LTIuMzk5bC0yLjAxLTEuNzc0Yy0uNjU4Ljc2NS0xLjQ4MSAxLjM3LTIuNDA3IDEuNzcxLS45MjYuNC0xLjkzMS41ODQtMi45MzguNTM4LTMuOTEzIDAtNS45NjYtMi41NTUtNS45NjYtNi45OTJoMTMuNjk1em0tMjMuODgzLS43OGMwIDMuOTQ1LS42NTIgNy43MjktNS4wNTYgNy43MjlzLTUuMDk5LTMuNzg0LTUuMDk5LTcuNzI5YzAtMy45NDUuNjYyLTcuNzMgNS4wOTktNy43MyA0LjQzNiAwIDUuMDU2IDMuNzg1IDUuMDU2IDcuNzN6bTIuOTYyIDBjMC0zLjIwNy0uNDQ5LTYuNTc1LTIuNDctOC41NTItMS4zNDQtMS4yMjMtMy4xMTItMS44NzEtNC45MjgtMS44MDctMS4wOTQtLjA4Mi0yLjE5LjExMi0zLjE5LjU2NC0uOTk5LjQ1Mi0xLjg2OSAxLjE0OC0yLjUyOSAyLjAyM1Y4Ni43NDJoLTIuOTUxdjI5LjI3aDIuOTUxdi0yLjQyN2MuNjQ3Ljg5NiAxLjUxMiAxLjYxMSAyLjUxMiAyLjA3OSAxLjAwMS40NjggMi4xMDUuNjcyIDMuMjA3LjU5NCAxLjgxMS4wNzMgMy41NzktLjU2NCA0LjkyOC0xLjc3NSAyLjAyMS0yLjA1MiAyLjQ3LTUuMzQ1IDIuNDctOC41NTJ2LS4wMzJ6bS0yMS4zODEgNC4yMjNjMC0zLjgyNy0yLjQyNy01LjE0Mi01Ljk1NC01LjQ2M2wtMy4yMDgtLjI4OWMtMi41MTItLjI3OC0zLjU4MS0xLjE4Ni0zLjU4MS0yLjk5MyAwLTIuMTM4IDEuNTYxLTMuMzM1IDQuNTIyLTMuMzM1IDEuOTEtLjA2NyAzLjc4OC40OTYgNS4zNDUgMS42MDNsMS45MjUtMS45MjRjLTIuMTA4LTEuNTIyLTQuNjc0LTIuMjc2LTcuMjctMi4xMzgtNC4zNjEgMC03LjQ4MyAyLjIyNC03LjQ4MyA1LjkyMiAwIDMuMzY4IDIuMTM4IDUuMDg5IDYuMDQgNS40MmwzLjMzNS4yODljMi4zODQuMjAzIDMuMzY4IDEuMTU1IDMuMzY4IDIuOTYxIDAgMi4zODQtMi4wMSAzLjU3MS01LjM0NSAzLjU3MS0xLjE1My4wNjUtMi4zMDctLjExLTMuMzg4LS41MTMtMS4wODItLjQwMy0yLjA2OS0xLjAyNS0yLjg5OC0xLjgyOGwtMS45MzUgMS45MTNjMi4xMzggMi4xMzggNC44NTMgMi45MTkgOC4zMDYgMi45MTkgNC45MjggMCA4LjIyMS0yLjI2NyA4LjIyMS02LjE2OXYuMDU0em0tMzQuNDMzIDUuODY5di0xMi45NjhjMC00LjU2NC0yLjY3My03LjQ4My03LjI4MS03LjQ4My0xLjA2Ny0uMDMtMi4xMjkuMTc2LTMuMTA4LjYwMy0uOTc5LjQyNy0xLjg1MyAxLjA2NC0yLjU1NyAxLjg2N1Y4Ni43NDJoLTIuOTYydjI5LjI3aDIuOTYydi0xMi40OTdjMC0zLjU4MSAxLjk2Ny01LjM0NSA1LjA1Ni01LjM0NSAzLjA5IDAgNC45MjggMS43NjQgNC45MjggNS4zNDV2MTIuNDk3bDIuOTYyLS4wMjF6bS0yNC43MzgtMTEuNTM1SDE3N2MtLjA0Ny0xLjE1NS4xNjUtMi4zMDUuNjItMy4zNjguNDEtLjkwOSAxLjA3NS0xLjY4IDEuOTEzLTIuMjIxLjgzOC0uNTQxIDEuODE0LS44MyAyLjgxMi0uODMuOTk4IDAgMS45NzQuMjg5IDIuODEyLjgzLjgzOC41NCAxLjUwMiAxLjMxMiAxLjkxMyAyLjIyMS40NTYgMS4wNjQuNjgyIDIuMjExLjY2MyAzLjM2OGgtLjA0M3ptMi45NjEgMi4yMjN2LTEuMzE0YzAtNi4wODMtMy4wNDYtOS44MjUtOC4zMDYtOS44MjVzLTguMjk2IDMuNzg0LTguMjk2IDEwLjM1OWMwIDcuMTUyIDMuNDUzIDEwLjM1OSA4LjgzIDEwLjM1OSAxLjM4OC4wNjQgMi43NzMtLjE4MyA0LjA1My0uNzIzIDEuMjgtLjU0MSAyLjQyMy0xLjM2IDMuMzQ1LTIuMzk5bC0yLjAxLTEuNzc0Yy0uNjU3Ljc2NS0xLjQ4IDEuMzctMi40MDYgMS43NzEtLjkyNi40LTEuOTMxLjU4NC0yLjkzOS41MzgtMy45MDIgMC01Ljk2NS0yLjU1NS01Ljk2NS02Ljk5MmgxMy42OTR6bS0xOC45MTEgOS4zMzNsLTguMDUtMTIuNDk3IDYuODYzLTcuNzI5aC0zLjc4NGwtOS4xMjkgMTAuNTE5Vjg2Ljc0MmgtMi45NjJ2MjkuMjdoMi45NjJ2LTUuODM3bDMuOTQ0LTQuNTIyIDYuNDE0IDEwLjM1OWgzLjc0MnptLTM4LjY3OC0xMS41NTZoLTEwLjY5Yy0uMDQ2LTEuMTU1LjE2NS0yLjMwNS42Mi0zLjM2OC40MTEtLjkwOSAxLjA3NS0xLjY4IDEuOTEzLTIuMjIxLjgzOC0uNTQxIDEuODE1LS44MyAyLjgxMi0uODMuOTk4IDAgMS45NzQuMjg5IDIuODEyLjgzLjgzOS41NCAxLjUwMyAxLjMxMiAxLjkxMyAyLjIyMS40NTEgMS4wNjUuNjc3IDIuMjEyLjY2MyAzLjM2OGgtLjA0M3ptMi45NjIgMi4yMjN2LTEuMzE0YzAtNi4wODMtMy4wNDctOS44MjUtOC4zMDctOS44MjUtNS4yNTkgMC04LjMwNiAzLjc4NC04LjMwNiAxMC4zNTkgMCA3LjE1MiAzLjQ1MyAxMC4zNTkgOC44NDEgMTAuMzU5IDEuMzg4LjA2NCAyLjc3Mi0uMTgzIDQuMDUyLS43MjMgMS4yOC0uNTQxIDIuNDIzLTEuMzYgMy4zNDYtMi4zOTlsLTIuMDIxLTEuNzc0Yy0uNjU3Ljc2NS0xLjQ4IDEuMzctMi40MDYgMS43NzEtLjkyNi40LTEuOTMxLjU4NC0yLjkzOS41MzgtMy45MDIgMC01Ljk2NS0yLjU1NS01Ljk2NS02Ljk5MmgxMy43MDV6bS0xNy44NTMtMTkuOTM3aC0zLjI4MmwtNy42MTIgMjMuNjc5LTcuNi0yMy42NzloLTMuMjgybDkuNjIxIDI5LjI3aDIuNTU1bDkuNi0yOS4yN3pNMjIyLjY4IDk1Ljc1M2g1LjYwMXYyLjU5OGgtNC4zNzJjLTIuMzUyIDAtMy4wNDcgMS4wNjktMy4wNDcgMy4zMjR2MTQuMjgzaC0yLjk1di0xNS4wNjNjMC0zLjEyMiAxLjUxOC01LjE0MiA0Ljc2OC01LjE0MnpNMTQ1LjQ1MyA5NS43NTNoNS42MTJ2Mi41OThoLTQuMzgzYy0yLjM0MSAwLTMuMDQ3IDEuMDY5LTMuMDQ3IDMuMzI0djE0LjI4M2gtMi45NXYtMTUuMDYzYzAtMy4xMjIgMS41MTgtNS4xNDIgNC43NjgtNS4xNDJ6Ii8+DQogIDwvZz4NCiAgPGRlZnM+DQogICAgPGNsaXBQYXRoIGlkPSJjbGlwMCI+DQogICAgICA8cGF0aCBmaWxsPSIjZmZmIiBkPSJNMCAwSDQwMFYxMTYuMjU3SDB6Ii8+DQogICAgPC9jbGlwUGF0aD4NCiAgPC9kZWZzPg0KPHNjcmlwdCB4bWxucz0iIi8+PC9zdmc+" alt="Leipziger Verkehrsbetriebe"></a>
+  <span class="font-bold">LeipzigMOVE</span>
+</div></header>
+<main>
+  <div class="wrap hero">
+    <h1 class="font-bold">LeipzigMOVE Status</h1>
+    <svg aria-hidden="true" viewBox="0 0 230 68" fill="none" stroke="#032c58" stroke-width="3" stroke-linecap="round">
+      <path d="M7 48H85Q95 48 104 39L120 23Q129 14 139 14H221" stroke="#fbc10f" stroke-width="7"/>
+      <g fill="white"><circle cx="8" cy="48" r="6"/><circle cx="68" cy="48" r="6"/><circle cx="151" cy="14" r="6"/><circle cx="221" cy="14" r="6"/></g>
+    </svg>
+  </div>
+  <div class="panel"><div class="wrap cards">
+    <section lang="de" class="rounded-lg" aria-labelledby="de">
+      <div class="top">Aktueller Status<span>DE</span></div>
+      <h2 id="de">
+        <svg aria-hidden="true" viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="#def5ea"/><path d="M11 20l6 6 12-13" fill="none" stroke="#087552" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Derzeit liegt kein Systemfehler vor.
+      </h2>
       <p>Alle Funktionen von LeipzigMOVE stehen uneingeschränkt zur Verfügung. Vielen Dank für deine Nutzung.</p>
-      <p>Kontakt: <a href="https://www.l.de/kontakt">https://www.l.de/kontakt</a></p>
+      <a class="bg-primary-yellow text-primary-dark-blue font-bold" href="https://www.l.de/kontakt">Kontakt
+        <svg width="20" height="20" aria-hidden="true" viewBox="0 0 20 20"><path d="M2 10h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+      </a>
     </section>
-
-    <section>
-      <h2>Current Status (EN)</h2>
-      <p><strong>There are currently no system issues.</strong></p>
+    <section lang="en" class="rounded-lg" aria-labelledby="en">
+      <div class="top">Current Status<span>EN</span></div>
+      <h2 id="en">
+        <svg aria-hidden="true" viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="#def5ea"/><path d="M11 20l6 6 12-13" fill="none" stroke="#087552" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        There are currently no system issues.
+      </h2>
       <p>All LeipzigMOVE features are fully available. Thank you for using our service.</p>
-      <p>Contact: <a href="https://www.l.de/kontakt">https://www.l.de/kontakt</a></p>
+      <a class="bg-primary-yellow text-primary-dark-blue font-bold" href="https://www.l.de/kontakt">Contact
+        <svg width="20" height="20" aria-hidden="true" viewBox="0 0 20 20"><path d="M2 10h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+      </a>
     </section>
-  </main>
-
+  </div></div>
+</main>
+<footer><div class="wrap">
+  <span>© Leipziger Verkehrsbetriebe (LVB) GmbH</span>
+  <nav aria-label="Rechtliches">
+    <a class="underline" href="https://www.l.de/impressum/">Impressum</a>
+    <a class="underline" href="https://www.l.de/datenschutz/">Datenschutz</a>
+  </nav>
+</div></footer>
 </body>
 </html>
