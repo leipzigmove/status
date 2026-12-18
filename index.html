@@ -30,19 +30,24 @@
     .hero{padding-block:46px}
     h1,h2,p{margin:0}
     h1{font-size:clamp(32px,4.6vw,48px);line-height:1.12;letter-spacing:-.04em}
+    .stamp{display:flex;align-items:baseline;gap:4px 10px;flex-wrap:wrap;margin-top:12px;font-size:16px;color:#374c61}
+    #status-time{font-variant-numeric:tabular-nums;white-space:nowrap;color:#032c58}
     .hero svg{width:26%;max-width:225px}
     .panel{background:#f4f7fa;border-block:1px solid #e3eaf0;padding:40px 0;flex:auto;display:flex;align-items:center}
     .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
-    section{background:white;border:1px solid #dbe3eb;padding:clamp(22px,3vw,34px);display:flex;flex-direction:column;align-items:flex-start}
+    section{min-width:0;background:white;border:1px solid #dbe3eb;padding:clamp(22px,3vw,34px);display:flex;flex-direction:column;align-items:flex-start}
     .top{width:100%;font-size:15px;font-weight:bold}
     .top span{font-size:13px;background:#edf3f9;padding:4px 10px;border-radius:5px}
-    h2{display:flex;align-items:center;gap:12px;font-size:clamp(21px,2.25vw,26px);font-weight:bold;line-height:1.23;letter-spacing:-.022em;margin:28px 0 16px}
+    h2{display:flex;width:100%;align-items:flex-start;gap:12px;font-size:clamp(21px,2.25vw,26px);font-weight:bold;line-height:1.23;letter-spacing:-.022em;margin:28px 0 16px}
     h2 svg{flex:none;width:38px}
+    h2 span,section p{min-width:0;max-width:100%;hyphens:auto;overflow-wrap:anywhere}
+    section p{width:100%;white-space:pre-line}
+    section p + p{margin-top:-10px}
     p{color:#374c61;font-size:17px;margin-bottom:28px}
     a{color:inherit;text-underline-offset:4px}
     a:focus-visible{outline:3px solid #185990;outline-offset:4px}
-    section a{display:flex;align-items:center;gap:24px;padding:11px 20px;min-height:46px;border-radius:5px;margin-top:auto;text-decoration:none}
-    section a:hover{background:#ffca27}
+    section > a{display:flex;align-items:center;gap:24px;padding:11px 20px;min-height:46px;border-radius:5px;margin-top:auto;text-decoration:none}
+    section > a:hover{background:#ffca27}
     footer div{padding:21px 0;font-size:14px;flex-wrap:wrap}
     nav a{padding:8px 0}
     @media(max-width:740px){
@@ -68,7 +73,14 @@
 </div></header>
 <main>
   <div class="wrap hero">
-    <h1 class="font-bold">LeipzigMOVE Status</h1>
+    <div>
+      <h1 class="font-bold">LeipzigMOVE Status</h1>
+      <div class="stamp">
+        <span>Stand / <span lang="en">Last updated</span></span>
+        <!-- Datum und Uhrzeit der Meldung einmal für beide Sprachen eintragen (TT.MM.JJJJ, HH:MM, Ortszeit Leipzig). -->
+        <strong id="status-time">--.--.----, --:--</strong>
+      </div>
+    </div>
     <svg aria-hidden="true" viewBox="0 0 230 68" fill="none" stroke="#032c58" stroke-width="3" stroke-linecap="round">
       <path d="M7 48H85Q95 48 104 39L120 23Q129 14 139 14H221" stroke="#fbc10f" stroke-width="7"/>
       <g fill="white"><circle cx="8" cy="48" r="6"/><circle cx="68" cy="48" r="6"/><circle cx="151" cy="14" r="6"/><circle cx="221" cy="14" r="6"/></g>
@@ -79,7 +91,7 @@
       <div class="top">Aktueller Status<span>DE</span></div>
       <h2 id="de">
         <svg aria-hidden="true" viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="#def5ea"/><path d="M11 20l6 6 12-13" fill="none" stroke="#087552" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        Derzeit liegt kein Systemfehler vor.
+        <span>Derzeit liegt kein Systemfehler vor.</span>
       </h2>
       <p>Alle Funktionen von LeipzigMOVE stehen uneingeschränkt zur Verfügung. Vielen Dank für deine Nutzung.</p>
       <a class="bg-primary-yellow text-primary-dark-blue font-bold" href="https://www.l.de/kontakt">Kontakt
@@ -90,7 +102,7 @@
       <div class="top">Current Status<span>EN</span></div>
       <h2 id="en">
         <svg aria-hidden="true" viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="#def5ea"/><path d="M11 20l6 6 12-13" fill="none" stroke="#087552" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        There are currently no system issues.
+        <span>There are currently no system issues.</span>
       </h2>
       <p>All LeipzigMOVE features are fully available. Thank you for using our service.</p>
       <a class="bg-primary-yellow text-primary-dark-blue font-bold" href="https://www.l.de/kontakt">Contact
